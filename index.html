@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo de Conhecimento em TI</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="particles-js"></div>
+    <div class="scanline-overlay"></div>
+
+    <div class="container">
+        <!-- HEADER ATUALIZADO PARA CORRIGIR A SOBREPOSIÇÃO -->
+        <header class="hidden">
+            <button id="back-btn">Voltar ao Menu</button>
+            <div id="game-status">
+                <div id="score-container">Pontuação: <span id="score">100</span></div>
+                <div id="timer-container">Tempo: <span id="timer">--</span></div>
+                <div id="streak-container">Sequência: <span id="streak">0</span></div>
+            </div>
+        </header>
+
+        <!-- Menu Gamer -->
+        <div id="main-menu">
+            <h1 class="glitch" data-text="Jogo de Conhecimento em TI">Jogo de Conhecimento em TI</h1>
+            <p class="menu-subtitle">Selecione o nível de dificuldade para iniciar a simulação.</p>
+            <div class="level-buttons">
+                <button class="cybr-btn" data-level="facil">Fácil<span aria-hidden>_</span><span aria-hidden class="cybr-btn__glitch">Fácil_</span></button>
+                <button class="cybr-btn" data-level="medio">Médio<span aria-hidden>_</span><span aria-hidden class="cybr-btn__glitch">Médio_</span></button>
+                <button class="cybr-btn" data-level="dificil">Difícil<span aria-hidden>_</span><span aria-hidden class="cybr-btn__glitch">Difícil_</span></button>
+            </div>
+            <button class="cybr-btn" id="how-to-play-btn">Instruções<span aria-hidden>_</span><span aria-hidden class="cybr-btn__glitch">Instruções_</span></button>
+        </div>
+
+        <main id="game-container" class="hidden">
+            <div id="items-container"></div>
+            <div id="drop-zones">
+                <div class="drop-zone" data-category="linguagens"><h3>Linguagens de Programação</h3></div>
+                <div class="drop-zone" data-category="frameworks"><h3>Frameworks / Bibliotecas</h3></div>
+                <div class="drop-zone" data-category="relacional"><h3>Banco de Dados Relacional</h3></div>
+                <div class="drop-zone" data-category="nao-relacional"><h3>Banco de Dados Não Relacional</h3></div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Áudios da Interface -->
+    <audio id="audio-hover" src="assets/sounds/hover.mp3" preload="auto"></audio>
+    <audio id="audio-click" src="assets/sounds/click.mp3" preload="auto"></audio>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="https://cdn.jsdelivr.net/npm/tsparticles@2/tsparticles.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
